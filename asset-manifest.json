@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Alzheimer/static/css/main.e6c13ad2.css",
+    "main.js": "/Alzheimer/static/js/main.8d9ea563.js",
+    "static/js/453.914cc8cc.chunk.js": "/Alzheimer/static/js/453.914cc8cc.chunk.js",
+    "index.html": "/Alzheimer/index.html",
+    "main.e6c13ad2.css.map": "/Alzheimer/static/css/main.e6c13ad2.css.map",
+    "main.8d9ea563.js.map": "/Alzheimer/static/js/main.8d9ea563.js.map",
+    "453.914cc8cc.chunk.js.map": "/Alzheimer/static/js/453.914cc8cc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.8d9ea563.js"
+  ]
+}
